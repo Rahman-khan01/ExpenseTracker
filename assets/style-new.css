@@ -1,0 +1,190 @@
+/* expense-management-styles.css */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #006600 0%, #003300 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: white;
+  width: 350px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(53, 60, 46, 0.1);
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 20px rgba(119, 211, 77, 0.6);
+}
+
+h1 {
+  text-align: center;
+  color: #486724;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+input:hover, 
+input:focus {
+  transform: scale(1.02);
+  box-shadow: 0px 4px 10px rgba(23, 29, 23, 0.5);
+}
+
+button {
+  background-color: #486724;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #083b08;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(16, 114, 16, 0.6);
+}
+
+p {
+  text-align: center;
+  margin-top: 15px;
+}
+
+a {
+  color: #486724;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #a6c683;
+}
+
+/* Dashboard and List Styles */
+.dashboard-container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(53, 60, 46, 0.1);
+  padding: 30px;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.expense-list {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.expense-list th {
+  background-color: #486724;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.expense-list td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.expense-list tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.expense-list tr:hover {
+  background-color: #e6e6e6;
+}
+
+/* Navigation Styles */
+.navbar {
+  background-color: #486724;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+  color: #a6c683;
+}
+
+/* Form Variations */
+.add-expense-form,
+.edit-profile-form {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(53, 60, 46, 0.1);
+  padding: 30px;
+  width: 400px;
+}
+
+/* Alert Styles */
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+.alert-success {
+  background-color: #dff0d8;
+  color: #3c763d;
+  border: 1px solid #d6e9c6;
+}
+
+.alert-error {
+  background-color: #f2dede;
+  color: #a94442;
+  border: 1px solid #ebccd1;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+  .container,
+  .dashboard-container,
+  .add-expense-form,
+  .edit-profile-form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar a {
+    margin: 10px 0;
+  }
+}

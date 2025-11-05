@@ -1,0 +1,37 @@
+/* .dash-btn {
+  background-color: #486724;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.dash-btn:hover {
+  background-color: #083b08;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(16, 114, 16, 0.6);
+} */
+
+.dash-btn {
+  background-color: #486724;
+  color: white;
+  border: none;
+  padding: 6px 12px;           /* Reduced padding for smaller size */
+  font-size: 14px;             /* Smaller text size */
+  border-radius: 3px;          /* Slightly smaller rounded corners */
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;       /* Keeps it clean and inline */
+}
+
+.dash-btn:hover {
+  background-color: #083b08;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(16, 114, 16, 0.6);
+}

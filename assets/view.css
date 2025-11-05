@@ -1,0 +1,172 @@
+/* View Expenses Page Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #006600 0%, #003300 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  background-color: white;
+  width: 400px; /* Matched with Dashboard */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(53, 60, 46, 0.1);
+  transition: all 0.3s ease;
+  overflow-x: auto;
+}
+
+.container:hover {
+  transform: scale(1.05); /* Matched hover effect */
+  box-shadow: 0px 6px 20px rgba(119, 211, 77, 0.6);
+}
+
+.welcome-message {
+  margin-bottom: 20px;
+  color: #486724;
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  text-align: center;
+  color: #486724;
+  margin-bottom: 25px;
+}
+
+/* Search Form Styles */
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.search-form label {
+  color: #333;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+.search-form input,
+.search-form select {
+  flex-grow: 1;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.search-form input:hover,
+.search-form input:focus,
+.search-form select:hover,
+.search-form select:focus {
+  transform: scale(1.02);
+  box-shadow: 0px 4px 10px rgba(23, 29, 23, 0.5);
+}
+
+.search-form button {
+  background-color: #486724;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.search-form button:hover {
+  background-color: #083b08;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(16, 114, 16, 0.6);
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+table th {
+  background-color: #486724;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+table tr:hover {
+  background-color: #e6e6e6;
+}
+
+/* Action Links */
+table a {
+  color: #486724;
+  text-decoration: none;
+  margin-right: 10px;
+  transition: color 0.3s ease;
+}
+
+table a:hover {
+  color: #083b08;
+  text-decoration: underline;
+}
+
+/* Pagination Styles */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.pagination a {
+  color: #486724;
+  text-decoration: none;
+  padding: 8px 12px;
+  border: 1px solid #486724;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.pagination a:hover {
+  background-color: #486724;
+  color: white;
+}
+
+.pagination a.active {
+  background-color: #486724;
+  color: white;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .search-form {
+    flex-direction: column;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
